@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+    height:0;
+
+}
+.cantanier{
+    height: 80px;
+    width: 100%;
+    background-color: #fffffff8;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+.logo{
+    height: 100px;
+    width: 300px;
+    background-image: cover;
+}
+.logo img{
+    margin: 10px;
+    height: 50px;
+    width: 90px;
+}
+.contaner_porduct{  
+
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.box1{
+    background-image: cover;
+    margin-top: 15px;
+    margin-left: 25px;
+    height: 450px;
+    width: 650px;
+    background-color:;
+    /* box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px; */
+    
+}
+.box1.h1.p{
+    margin-top: 15px;
+    height: 350px;
+    width: 550;
+    margin-left: 5px;
+}
+button{
+    height:40px ;
+    width:100px ;
+    align-items: center;
+    justify-content: center;
+    margin-left:220px;
+    background-color: blue;
+
+
+
+}
+
+.box2{
+    margin-top: 15px;
+    margin-left: 25px;
+    height: 450px;
+    width: 650px;
+    background-color:;
+    /* box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px; */
+    display: flex;
+    
+
+}
+.pic1{
+   background-color: rgb(110, 107, 101);
+   height:320px ;
+   width:190px ;
+   margin: 15px;
+   margin-top: 35px;
+   border-radius: 15px;
+   margin-left: 80px;
+   
+}
+ .pic2{
+   background-color: rgb(110, 107, 101);
+   height:200px ;
+   width:170px ;
+   margin-top: 15px;
+   margin-left: 25px;
+   border-radius: 15px;
+   
+   
+}
+.pic3{
+   background-color: rgb(110, 107, 101);
+   height:150px ;
+   width:170px ;
+   margin-top: 230px;
+   border-radius: 15px;
+   margin-left: -167px;
+   
+} 
+.panel{
+    
+    height: 20px;
+    width: 30px;
+    background-color: aqua;
+
+}
+
+   
